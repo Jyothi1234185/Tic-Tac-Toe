@@ -1,0 +1,13 @@
+-->Tic Tac Toe (Java)
+-A simple console-based Tic Tac Toe game built using Java.
+-->Features
+-Two-player game
+-3x3 board using array
+-Win and draw detection
+-User input validation
+-->How to Run
+-Open the project in any Java IDE (Eclipse / IntelliJ).
+-Run LaunchGame.java.
+-Play the game in the console.
+-->Technologies Used
+-Java
